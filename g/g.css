@@ -1,0 +1,59 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    z-index: 2;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 40px;
+    font-family: piexl;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(47, 54, 153);
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* header */
+
+@font-face {
+    font-family: piexl;
+    src: url(../font/Minecraft\ Logotype.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: piexl2;
+    src: url(../font/Silver.ttf);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font */
+
+.carousel{
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel img{
+  width: 100%;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
